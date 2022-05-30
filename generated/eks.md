@@ -12,7 +12,7 @@ To use this module in your Terraform, use the below source value.
 
 ```hcl
 module "my_eks" {
-  source = "s3::https://test-tf-modules-versioning.s3.eu-west-1.amazonaws.com/eks-0.2.0.zip"
+  source = "s3::https://test-tf-modules-versioning.s3.eu-west-1.amazonaws.com/eks-0.2.1.zip"
 
   # also any inputs for the module (see below)
 }
@@ -89,7 +89,6 @@ No requirements.
 | <a name="input_ec2_disk_size"></a> [ec2\_disk\_size](#input\_ec2\_disk\_size) | Workers' disk size. | `string` | `"40"` | no |
 | <a name="input_ec2_instance_types"></a> [ec2\_instance\_types](#input\_ec2\_instance\_types) | Node group's instance type(s). | `list(string)` | <pre>[<br>  "t3.medium"<br>]</pre> | no |
 | <a name="input_enable_custom_service_accounts"></a> [enable\_custom\_service\_accounts](#input\_enable\_custom\_service\_accounts) | If set to true cubbit service accounts will not be created.<br> At their place a map of custom service account can be provided. | `bool` | `false` | no |
-| <a name="input_example_test"></a> [example\_test](#input\_example\_test) | n/a | `bool` | `false` | no |
 | <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | EC2 instance type used for the EKS cluster. | `string` | `"30"` | no |
 | <a name="input_map_accounts"></a> [map\_accounts](#input\_map\_accounts) | Additional AWS account numbers to add to the aws-auth configmap. | `list(string)` | `[]` | no |
 | <a name="input_map_roles"></a> [map\_roles](#input\_map\_roles) | Additional IAM roles to add to the aws-auth configmap. | <pre>list(object({<br>    rolearn  = string<br>    username = string<br>    groups   = list(string)<br>  }))</pre> | `[]` | no |
@@ -118,6 +117,13 @@ No requirements.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## 0.2.1 (2022-05-30)
+* PR [#10](https://github.com/giacomoaluigi/terraform-modules-demo/pull/10) - test-s3-source
+
+```
+nothing
+```
+
 ## 0.2.0 (2022-05-30)
 * PR [#9](https://github.com/giacomoaluigi/terraform-modules-demo/pull/9) - test autoincrement
 
