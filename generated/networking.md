@@ -12,7 +12,7 @@ To use this module in your Terraform, use the below source value.
 
 ```hcl
 module "my_networking" {
-  source = "s3::https://test-tf-modules-versioning.s3.eu-west-1.amazonaws.com/networking-0.1.0.zip"
+  source = "s3::https://test-tf-modules-versioning.s3.eu-west-1.amazonaws.com/networking-0.2.0.zip"
 
   # also any inputs for the module (see below)
 }
@@ -50,10 +50,16 @@ No outputs.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## 0.2.0 (2022-06-01)
+* PR [#13](https://github.com/giacomoaluigi/terraform-modules-demo/pull/13) - fix relative tgbindings yaml relative path
+
+```
+main.tf - change yaml relative path
+```
+
 ## 0.1.0 (2022-05-30)
 * PR [#7](https://github.com/giacomoaluigi/terraform-modules-demo/pull/7) - networking module
 
 ```
 add networking module
 ```
-
